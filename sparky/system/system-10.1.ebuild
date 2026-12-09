@@ -26,7 +26,7 @@ RDEPEND="
 	dev-python/virtualenv
 	media-sound/alsa-utils
 	net-dns/openresolv
-	net-misc/ntp
+	net-misc/chrony
 	sparky/unix-utils
 	sys-apps/hdparm
 	sys-apps/nvme-cli
